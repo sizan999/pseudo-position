@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>psedo element</title>
+    <style>
+        h3::after{
+           content: '.pdf'; 
+           font-size: 12px;
+           color: red;
+           background-color: yellow;
+        }
+        h3::before{
+            content: 'Start: ';
+            font-size: 12px;
+           color: red;
+           background-color: yellow;
+
+        }
+        p::first-letter{
+            font-size: 2em;
+        }
+        p::first-line{
+            color: blue;
+        }
+        ::selection{
+            background-color: springgreen;
+        }
+    </style>
+</head>
+<body>
+    <h3>heading 1</h3>
+    <h3>heading 2</h3>
+    <h3>heading 3</h3>
+    <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Pariatur, laboriosam!Lorem
+    </p>
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Suscipit debitis minima, velit vel facilis deserunt sapiente qui maxime molestiae non neque eaque molestias eos voluptatum nulla tenetur accusamus, ipsam, quae a sit harum error eius dolore? Optio ipsum quo perferendis rerum error. Corporis neque cumque saepe tempore atque blanditiis ipsa.</p>
+    <p>Culpa, ab velit. Veritatis incidunt animi quia ducimus ipsum in!</p>
+    <script>
+        alert( "welcome to my channel" )
+    </script>
+</body>
+</html>
